@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ca" data-theme="clar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miquel Larios Linares — Portafolis</title>
+<meta name="description" content="Portafolis de Miquel Larios Linares, estudiant de Desenvolupament d'Aplicacions Multiplataforma a Reus. Projectes, coneixements, formació i contacte.">
+<meta name="theme-color" content="#f6f8fc">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#principal">Vés al contingut</a>
+
+<!-- Fons decoratiu -->
+<div class="bombolles" aria-hidden="true">
+  <span class="bombolla b1"></span>
+  <span class="bombolla b2"></span>
+  <span class="bombolla b3"></span>
+  <span class="bombolla b4"></span>
+  <span class="bombolla b5"></span>
+</div>
+
+<!-- ================= NAVEGACIÓ ================= -->
+<header class="capçalera">
+  <nav class="nav" aria-label="Navegació principal">
+    <ul>
+      <li><a href="#inici" class="nav-link">Inici</a></li>
+      <li><a href="#projectes" class="nav-link">Projectes</a></li>
+      <li><a href="#coneixements" class="nav-link">Coneixements</a></li>
+      <li><a href="#formacio" class="nav-link">Formació</a></li>
+      <li><a href="#contacte" class="nav-link">Contacte</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Botó de tema clar/fosc -->
+<button type="button" id="tema" class="tema" aria-pressed="false">
+  <span class="tema-icona" aria-hidden="true">◐</span>
+  <span class="tema-text">Fosc</span>
+</button>
+
+<main id="principal">
+
+  <!-- ================= INICI ================= -->
+  <section id="inici" class="inici">
+    <figure class="retrat">
+      <img src="foto.png" alt="Retrat de Miquel Larios Linares" width="286" height="331">
+    </figure>
+
+    <p class="estat"><span class="punt" aria-hidden="true"></span>Disponible per a pràctiques</p>
+
+    <h1>Miquel Larios Linares</h1>
+    <p class="rol">Estudiant de Desenvolupament d'Aplicacions Multiplataforma</p>
+
+    <p class="presentacio">
+      Vaig començar pels sistemes i les xarxes i he acabat al desenvolupament,
+      així que tant em trobo còmode muntant i configurant una màquina com escrivint
+      el codi que hi corre a sobre. Ara curso DAM a l'Institut Baix Camp i busco
+      unes pràctiques on treballar en projectes reals.
+    </p>
+
+    <ul class="dades">
+      <li><span class="dada-etiqueta">Població</span>Tarragona</li>
+      <li><span class="dada-etiqueta">Correu</span><a href="mailto:miquel28.ml@gmail.com">miquel28.ml@gmail.com</a></li>
+      <li><span class="dada-etiqueta">GitHub</span><a href="https://github.com/miquellarios-byte" target="_blank" rel="noopener noreferrer">miquellarios-byte</a></li>
+      <li><span class="dada-etiqueta">Idiomes</span>Català, castellà i anglès</li>
+    </ul>
+
+    <p class="accions">
+      <a class="boto boto-ple" href="#projectes">Veure els projectes</a>
+      <a class="boto" href="mailto:miquel28.ml@gmail.com">Escriu-me</a>
+    </p>
+  </section>
+
+  <!-- ================= PROJECTES ================= -->
+  <section id="projectes" class="seccio">
+    <h2>Projectes</h2>
+    <p class="seccio-intro">Filtra per tipus per trobar més ràpid el que t'interessi.</p>
+
+    <div class="filtres" role="group" aria-label="Filtrar projectes per tipus">
+      <button type="button" class="filtre" data-filter="tots" aria-pressed="true">Tots</button>
+      <button type="button" class="filtre" data-filter="web" aria-pressed="false">Web</button>
+      <button type="button" class="filtre" data-filter="escriptori" aria-pressed="false">Escriptori</button>
+      <button type="button" class="filtre" data-filter="dades" aria-pressed="false">Bases de dades</button>
+      <button type="button" class="filtre" data-filter="sistemes" aria-pressed="false">Sistemes i xarxes</button>
+    </div>
+
+    <p class="comptador" id="comptador" aria-live="polite"></p>
+
+    <ul class="graella" id="llista">
+
+      <li class="fitxa" data-category="escriptori dades" data-color="escriptori">
+        <div class="fitxa-dalt">
+          <span class="fitxa-tipus">Escriptori</span>
+          <span class="fitxa-any">2025</span>
+        </div>
+        <h3 class="fitxa-titol">Nom del projecte</h3>
+        <p class="fitxa-text">
+          Descripció del projecte: què fa l'aplicació, per a qui és i quina part
+          en vaig desenvolupar.
+        </p>
+        <ul class="tecno"><li>Java</li><li>MySQL</li><li>Eclipse</li></ul>
+        <p class="fitxa-enllacos">
+          <a href="#" target="_blank" rel="noopener noreferrer">Codi</a>
+        </p>
+      </li>
+
+      <li class="fitxa" data-category="web" data-color="web">
+        <div class="fitxa-dalt">
+          <span class="fitxa-tipus">Web</span>
+          <span class="fitxa-any">2025</span>
+        </div>
+        <h3 class="fitxa-titol">Nom del projecte</h3>
+        <p class="fitxa-text">
+          Descripció del projecte: quin problema resol, com està estructurat i
+          què en destacaria.
+        </p>
+        <ul class="tecno"><li>HTML</li><li>CSS</li><li>PHP</li><li>MySQL</li></ul>
+        <p class="fitxa-enllacos">
+          <a href="#" target="_blank" rel="noopener noreferrer">Veure'l en línia</a>
+          <a href="#" target="_blank" rel="noopener noreferrer">Codi</a>
+        </p>
+      </li>
+
+      <li class="fitxa" data-category="dades" data-color="dades">
+        <div class="fitxa-dalt">
+          <span class="fitxa-tipus">Bases de dades</span>
+          <span class="fitxa-any">2024</span>
+        </div>
+        <h3 class="fitxa-titol">Nom del projecte</h3>
+        <p class="fitxa-text">
+          Descripció del projecte: quines entitats hi ha, quin problema resol i
+          com s'hi connecta la resta del sistema.
+        </p>
+        <ul class="tecno"><li>MySQL</li><li>Python</li></ul>
+        <p class="fitxa-enllacos">
+          <a href="#" target="_blank" rel="noopener noreferrer">Codi</a>
+        </p>
+      </li>
+
+      <li class="fitxa" data-category="sistemes" data-color="sistemes">
+        <div class="fitxa-dalt">
+          <span class="fitxa-tipus">Sistemes i xarxes</span>
+          <span class="fitxa-any">2024</span>
+        </div>
+        <h3 class="fitxa-titol">Nom del projecte</h3>
+        <p class="fitxa-text">
+          Descripció del projecte: quina infraestructura vaig muntar, amb quines
+          eines i amb quin objectiu.
+        </p>
+        <ul class="tecno"><li>VirtualBox</li><li>Windows Server</li><li>Linux</li></ul>
+        <p class="fitxa-enllacos">
+          <a href="#" target="_blank" rel="noopener noreferrer">Documentació</a>
+        </p>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- ================= CONEIXEMENTS ================= -->
+  <section id="coneixements" class="seccio">
+    <h2>Coneixements</h2>
+    <p class="seccio-intro">Tot això ho he tocat entre l'SMX, el DAM i els projectes.</p>
+
+    <div class="blocs">
+      <article class="bloc" data-color="dades">
+        <h3>Llenguatges</h3>
+        <ul class="tecno gran">
+          <li>Python</li><li>Java</li><li>PHP</li><li>MySQL</li>
+          <li>Visual Basic .NET</li><li>C#</li>
+        </ul>
+      </article>
+
+      <article class="bloc" data-color="web">
+        <h3>Web</h3>
+        <ul class="tecno gran"><li>HTML</li><li>CSS</li></ul>
+      </article>
+
+      <article class="bloc" data-color="escriptori">
+        <h3>Entorns de desenvolupament</h3>
+        <ul class="tecno gran">
+          <li>Eclipse</li><li>Visual Studio Code</li><li>Visual Studio 2022</li>
+        </ul>
+      </article>
+
+      <article class="bloc" data-color="sistemes">
+        <h3>Sistemes i xarxes</h3>
+        <ul class="tecno gran">
+          <li>Muntatge i manteniment d'equips</li>
+          <li>Configuració bàsica de xarxes</li>
+          <li>Administració de Windows</li>
+          <li>Nocions de Linux</li>
+        </ul>
+      </article>
+
+      <article class="bloc" data-color="dades">
+        <h3>Eines</h3>
+        <ul class="tecno gran">
+          <li>VirtualBox</li><li>Git</li><li>GitHub</li><li>Excel</li>
+        </ul>
+      </article>
+
+      <article class="bloc" data-color="web">
+        <h3>Idiomes</h3>
+        <ul class="tecno gran">
+          <li>Català natiu</li><li>Castellà natiu</li><li>Anglès intermedi</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= FORMACIÓ ================= -->
+  <section id="formacio" class="seccio">
+    <h2>Formació i certificats</h2>
+
+    <h3 class="subtitol">Formació acadèmica</h3>
+    <ul class="linia">
+      <li data-color="escriptori">
+        <span class="linia-any">2025 — actualitat</span>
+        <span class="linia-titol">Desenvolupament d'Aplicacions Multiplataforma</span>
+        <span class="linia-lloc">Institut Baix Camp, Reus</span>
+      </li>
+      <li data-color="sistemes">
+        <span class="linia-any">2022 — 2024</span>
+        <span class="linia-titol">Sistemes Microinformàtics i Xarxes</span>
+        <span class="linia-lloc">Institut Vidal i Barraquer, Tarragona</span>
+      </li>
+    </ul>
+
+    <h3 class="subtitol">Certificats i cursos</h3>
+    <ul class="linia">
+      <li data-color="web">
+        <span class="linia-any">2025</span>
+        <span class="linia-titol">Fundamentos de JavaScript</span>
+        <span class="linia-lloc">8 hores</span>
+      </li>
+      <li data-color="dades">
+        <span class="linia-any">2025</span>
+        <span class="linia-titol">Python desde cero</span>
+        <span class="linia-lloc">12 hores</span>
+      </li>
+      <li data-color="sistemes">
+        <span class="linia-any">2022</span>
+        <span class="linia-titol">Socorrisme</span>
+        <span class="linia-lloc">GLOBAL ENCESAP, 100 hores</span>
+      </li>
+    </ul>
+
+    <h3 class="subtitol">Experiència i voluntariat</h3>
+    <ul class="linia">
+      <li data-color="escriptori">
+        <span class="linia-any">2022 — 2025</span>
+        <span class="linia-titol">Socorrista</span>
+        <span class="linia-lloc">Càmping Trillas, Hotel Belvedere i Sangulí Càmping &amp; Resort, Tarragona</span>
+      </li>
+      <li data-color="web">
+        <span class="linia-any">2022</span>
+        <span class="linia-titol">Assistent de bany · voluntariat</span>
+        <span class="linia-lloc">WAVE SOS, Torredembarra. Assistència a persones amb discapacitat o mobilitat reduïda</span>
+      </li>
+      <li data-color="dades">
+        <span class="linia-any">2021</span>
+        <span class="linia-titol">Cambrer</span>
+        <span class="linia-lloc">Mirall d'Estiu, Tarragona</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ================= CONTACTE ================= -->
+  <section id="contacte" class="seccio">
+    <h2>Contacte</h2>
+    <div class="contacte">
+      <p>Si vols comentar qualsevol d'aquests projectes o parlar de pràctiques, escriu-me i et responc.</p>
+      <p class="accions">
+        <a class="boto boto-ple" href="mailto:miquel28.ml@gmail.com">miquel28.ml@gmail.com</a>
+        <a class="boto" href="https://github.com/miquellarios-byte" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
+    </div>
+  </section>
+
+  <footer class="peu">
+    <p>Miquel Larios Linares · <span id="any"></span> · Fet amb HTML, CSS i JavaScript</p>
+  </footer>
+
+</main>
+
+<button type="button" id="amunt" class="amunt" hidden>
+  <span aria-hidden="true">↑</span>
+  <span class="visually-hidden">Tornar a dalt</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
