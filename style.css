@@ -17,6 +17,8 @@
   --escriptori: #7c5cf0;
   --dades: #e08b1f;
   --sistemes: #17a67c;
+  --jocs: #e0533b;
+  --mobil: #0f9bb5;
 
   --principal: var(--web);
 
@@ -40,6 +42,8 @@
   --escriptori: #a58cff;
   --dades: #f0ae52;
   --sistemes: #43cfa3;
+  --jocs: #ff7f63;
+  --mobil: #4cc9e0;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -381,6 +385,8 @@ main { position: relative; z-index: 1; }
 [data-color="escriptori"] { --c: var(--escriptori); }
 [data-color="dades"]      { --c: var(--dades); }
 [data-color="sistemes"]   { --c: var(--sistemes); }
+[data-color="jocs"]       { --c: var(--jocs); }
+[data-color="mobil"]      { --c: var(--mobil); }
 
 .fitxa {
   position: relative;
@@ -452,6 +458,20 @@ main { position: relative; z-index: 1; }
 .fitxa-enllacos a:hover { border-bottom-color: currentColor; }
 
 .fitxa[hidden] { display: none; }
+
+/* ---------- projecte destacat: ocupa tota l'amplada, amb vídeo ---------- */
+.fitxa-gran { grid-column: 1 / -1; padding: 1.25rem; gap: 1.25rem; }
+.fitxa-cos { display: flex; flex-direction: column; }
+.fitxa-media video {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: calc(var(--radi) - 6px); background: #0b0710;
+}
+.fitxa-gran .fitxa-titol { font-size: 1.6rem; }
+@media (min-width: 52rem) {
+  .fitxa-gran { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; padding: 1.5rem; gap: 1.75rem; }
+}
+
+.mes-github { text-align: center; margin: 2rem 0 0; }
 
 /* ================= BLOCS DE CONEIXEMENTS ================= */
 .blocs {

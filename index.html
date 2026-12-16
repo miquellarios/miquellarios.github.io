@@ -67,7 +67,7 @@
     <ul class="dades">
       <li><span class="dada-etiqueta">Població</span>Tarragona</li>
       <li><span class="dada-etiqueta">Correu</span><a href="mailto:miquel28.ml@gmail.com">miquel28.ml@gmail.com</a></li>
-      <li><span class="dada-etiqueta">GitHub</span><a href="https://github.com/miquellarios-byte" target="_blank" rel="noopener noreferrer">miquellarios-byte</a></li>
+      <li><span class="dada-etiqueta">GitHub</span><a href="https://github.com/miquellarios" target="_blank" rel="noopener noreferrer">miquellarios</a></li>
       <li><span class="dada-etiqueta">Idiomes</span>Català, castellà i anglès</li>
     </ul>
 
@@ -80,111 +80,221 @@
   <!-- ================= PROJECTES ================= -->
   <section id="projectes" class="seccio">
     <h2>Projectes</h2>
-    <p class="seccio-intro">Filtra per tipus per trobar més ràpid el que t'interessi.</p>
+    <p class="seccio-intro">Tots són projectes reals amb el codi a GitHub. Filtra per tipus per trobar més ràpid el que t'interessi.</p>
 
     <div class="filtres" role="group" aria-label="Filtrar projectes per tipus">
       <button type="button" class="filtre" data-filter="tots" aria-pressed="true">Tots</button>
+      <button type="button" class="filtre" data-filter="jocs" aria-pressed="false">Jocs</button>
+      <button type="button" class="filtre" data-filter="mobil" aria-pressed="false">Mòbil</button>
       <button type="button" class="filtre" data-filter="web" aria-pressed="false">Web</button>
       <button type="button" class="filtre" data-filter="escriptori" aria-pressed="false">Escriptori</button>
-      <button type="button" class="filtre" data-filter="dades" aria-pressed="false">Bases de dades</button>
-      <button type="button" class="filtre" data-filter="sistemes" aria-pressed="false">Sistemes i xarxes</button>
+      <button type="button" class="filtre" data-filter="equip" aria-pressed="false">En equip</button>
     </div>
 
     <p class="comptador" id="comptador" aria-live="polite"></p>
 
     <ul class="graella" id="llista">
 
-      <li class="fitxa" data-category="escriptori dades" data-color="escriptori">
-        <div class="fitxa-dalt">
-          <span class="fitxa-tipus">Escriptori</span>
-          <span class="fitxa-any">2025</span>
+      <!-- Projecte destacat -->
+      <li class="fitxa fitxa-gran" data-category="jocs equip" data-color="jocs">
+        <div class="fitxa-media">
+          <video controls preload="none" poster="media/voodoocombo.jpg" width="1280" height="720">
+            <source src="media/voodoocombo.mp4" type="video/mp4">
+            El teu navegador no pot reproduir el vídeo.
+          </video>
         </div>
-        <h3 class="fitxa-titol">Nom del projecte</h3>
+        <div class="fitxa-cos">
+          <div class="fitxa-dalt">
+            <span class="fitxa-tipus">Joc · Projecte destacat</span>
+            <span class="fitxa-any">2026</span>
+          </div>
+          <h3 class="fitxa-titol">VoodooCombo</h3>
+          <p class="fitxa-text">
+            Joc multijugador per a 2–4 persones, fet en equip amb en Joel Puyo (DevChallenge3).
+            Ninots vudú es barallen per uns doblons en partides de 90 segons: 12 personatges amb
+            dos atacs cadascun, bots amb tres nivells, partides a classe i per internet amb un enllaç.
+            Tot l'art i el so estan generats amb codi.
+          </p>
+          <ul class="tecno"><li>Godot 4</li><li>GDScript</li><li>Photon</li><li>Firebase</li><li>Python</li><li>Blender</li></ul>
+          <p class="fitxa-enllacos">
+            <a href="https://github.com/miquellarios/voodoocombo" target="_blank" rel="noopener noreferrer">Codi</a>
+            <a href="https://github.com/miquellarios/voodoocombo#readme" target="_blank" rel="noopener noreferrer">Com es juga</a>
+          </p>
+        </div>
+      </li>
+
+      <li class="fitxa" data-category="mobil equip" data-color="mobil">
+        <div class="fitxa-dalt">
+          <span class="fitxa-tipus">Mòbil · Android</span>
+          <span class="fitxa-any">2026</span>
+        </div>
+        <h3 class="fitxa-titol">Llista de la compra compartida</h3>
         <p class="fitxa-text">
-          Descripció del projecte: què fa l'aplicació, per a qui és i quina part
-          en vaig desenvolupar.
+          App feta en equip amb en Joel Puyo. Crees llistes de la compra, les guardes a l'historial
+          i veus en què gastes més, la mitjana setmanal i un gràfic amb tot. Amb inici de sessió.
         </p>
-        <ul class="tecno"><li>Java</li><li>MySQL</li><li>Eclipse</li></ul>
+        <ul class="tecno"><li>Kotlin</li><li>Jetpack Compose</li><li>Firebase</li></ul>
         <p class="fitxa-enllacos">
-          <a href="#" target="_blank" rel="noopener noreferrer">Codi</a>
+          <a href="https://github.com/joelpuyo-source/listaCompra" target="_blank" rel="noopener noreferrer">Codi</a>
+        </p>
+      </li>
+
+      <li class="fitxa" data-category="mobil" data-color="mobil">
+        <div class="fitxa-dalt">
+          <span class="fitxa-tipus">Mòbil · iOS</span>
+          <span class="fitxa-any">2026</span>
+        </div>
+        <h3 class="fitxa-titol">GameShelf</h3>
+        <p class="fitxa-text">
+          Catàleg de videojocs per a iPhone. Té cercador, filtre per plataforma i es pot ordenar
+          per títol, preu, any o puntuació, amb vista de llista i de targetes.
+        </p>
+        <ul class="tecno"><li>Swift</li><li>SwiftUI</li><li>Xcode</li></ul>
+        <p class="fitxa-enllacos">
+          <a href="https://github.com/miquellarios/GameShelf" target="_blank" rel="noopener noreferrer">Codi</a>
+        </p>
+      </li>
+
+      <li class="fitxa" data-category="mobil" data-color="mobil">
+        <div class="fitxa-dalt">
+          <span class="fitxa-tipus">Mòbil · Android</span>
+          <span class="fitxa-any">2026</span>
+        </div>
+        <h3 class="fitxa-titol">Perfil d'una app de fitness</h3>
+        <p class="fitxa-text">
+          Pantalla de perfil d'usuari i pantalla per editar-lo, amb foto, dades en targetes
+          i menús desplegables. Feta a partir del projecte base de classe.
+        </p>
+        <ul class="tecno"><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li></ul>
+        <p class="fitxa-enllacos">
+          <a href="https://github.com/miquellarios/PerfilFitness" target="_blank" rel="noopener noreferrer">Codi</a>
+        </p>
+      </li>
+
+      <li class="fitxa" data-category="mobil" data-color="mobil">
+        <div class="fitxa-dalt">
+          <span class="fitxa-tipus">Mòbil · Android</span>
+          <span class="fitxa-any">2026</span>
+        </div>
+        <h3 class="fitxa-titol">Calculadora d'IMC</h3>
+        <p class="fitxa-text">
+          La meva primera app d'Android. Introdueixes el nom, l'alçada i el pes, i et calcula
+          l'índex de massa corporal i la categoria que et correspon.
+        </p>
+        <ul class="tecno"><li>Kotlin</li><li>Jetpack Compose</li><li>Android Studio</li></ul>
+        <p class="fitxa-enllacos">
+          <a href="https://github.com/miquellarios/BMI-Calculator-Jetpack-Compose" target="_blank" rel="noopener noreferrer">Codi</a>
         </p>
       </li>
 
       <li class="fitxa" data-category="web" data-color="web">
         <div class="fitxa-dalt">
           <span class="fitxa-tipus">Web</span>
-          <span class="fitxa-any">2025</span>
+          <span class="fitxa-any">2026</span>
         </div>
-        <h3 class="fitxa-titol">Nom del projecte</h3>
+        <h3 class="fitxa-titol">Activitats de llenguatge de marques</h3>
         <p class="fitxa-text">
-          Descripció del projecte: quin problema resol, com està estructurat i
-          què en destacaria.
+          Recull de pàgines fetes a mà per practicar HTML i CSS: text, llistes, enllaços,
+          imatges i taules, publicades a GitHub Pages.
         </p>
-        <ul class="tecno"><li>HTML</li><li>CSS</li><li>PHP</li><li>MySQL</li></ul>
+        <ul class="tecno"><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul>
         <p class="fitxa-enllacos">
-          <a href="#" target="_blank" rel="noopener noreferrer">Veure'l en línia</a>
-          <a href="#" target="_blank" rel="noopener noreferrer">Codi</a>
+          <a href="https://miquellarios.github.io/lsgmi-aea1/" target="_blank" rel="noopener noreferrer">Veure-ho en línia</a>
+          <a href="https://github.com/miquellarios/lsgmi-aea1" target="_blank" rel="noopener noreferrer">Codi</a>
         </p>
       </li>
 
-      <li class="fitxa" data-category="dades" data-color="dades">
+      <li class="fitxa" data-category="web" data-color="web">
         <div class="fitxa-dalt">
-          <span class="fitxa-tipus">Bases de dades</span>
-          <span class="fitxa-any">2024</span>
+          <span class="fitxa-tipus">Web</span>
+          <span class="fitxa-any">2026</span>
         </div>
-        <h3 class="fitxa-titol">Nom del projecte</h3>
+        <h3 class="fitxa-titol">Aquest portafolis</h3>
         <p class="fitxa-text">
-          Descripció del projecte: quines entitats hi ha, quin problema resol i
-          com s'hi connecta la resta del sistema.
+          La pàgina que estàs veient (DevChallenge1). Filtre de projectes, tema clar i fosc que
+          es recorda, i navegació que marca la secció on ets.
         </p>
-        <ul class="tecno"><li>MySQL</li><li>Python</li></ul>
+        <ul class="tecno"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
         <p class="fitxa-enllacos">
-          <a href="#" target="_blank" rel="noopener noreferrer">Codi</a>
+          <a href="https://github.com/miquellarios/miquellarios.github.io" target="_blank" rel="noopener noreferrer">Codi</a>
         </p>
       </li>
 
-      <li class="fitxa" data-category="sistemes" data-color="sistemes">
+      <li class="fitxa" data-category="escriptori" data-color="escriptori">
         <div class="fitxa-dalt">
-          <span class="fitxa-tipus">Sistemes i xarxes</span>
-          <span class="fitxa-any">2024</span>
+          <span class="fitxa-tipus">Escriptori</span>
+          <span class="fitxa-any">2026</span>
         </div>
-        <h3 class="fitxa-titol">Nom del projecte</h3>
+        <h3 class="fitxa-titol">Moure noms entre llistes</h3>
         <p class="fitxa-text">
-          Descripció del projecte: quina infraestructura vaig muntar, amb quines
-          eines i amb quin objectiu.
+          Aplicació de Windows amb dues llistes i botons per passar noms d'una a l'altra.
+          Els botons només s'activen quan hi ha alguna cosa seleccionada.
         </p>
-        <ul class="tecno"><li>VirtualBox</li><li>Windows Server</li><li>Linux</li></ul>
+        <ul class="tecno"><li>Visual Basic .NET</li><li>Windows Forms</li><li>Visual Studio</li></ul>
         <p class="fitxa-enllacos">
-          <a href="#" target="_blank" rel="noopener noreferrer">Documentació</a>
+          <a href="https://github.com/miquellarios/ActivitatED_1" target="_blank" rel="noopener noreferrer">Codi</a>
+        </p>
+      </li>
+
+      <li class="fitxa" data-category="escriptori" data-color="escriptori">
+        <div class="fitxa-dalt">
+          <span class="fitxa-tipus">Escriptori</span>
+          <span class="fitxa-any">2026</span>
+        </div>
+        <h3 class="fitxa-titol">Registre de persones</h3>
+        <p class="fitxa-text">
+          Programa de consola que demana el nom, la data de naixement i el NIF de tres persones,
+          i comprova que la data sigui correcta abans de guardar-les.
+        </p>
+        <ul class="tecno"><li>Java</li><li>Eclipse</li></ul>
+        <p class="fitxa-enllacos">
+          <a href="https://github.com/miquellarios/ed-projecte" target="_blank" rel="noopener noreferrer">Codi</a>
         </p>
       </li>
 
     </ul>
+
+    <p class="mes-github">
+      <a class="boto" href="https://github.com/miquellarios" target="_blank" rel="noopener noreferrer">Veure tot el meu GitHub</a>
+    </p>
   </section>
 
   <!-- ================= CONEIXEMENTS ================= -->
   <section id="coneixements" class="seccio">
     <h2>Coneixements</h2>
-    <p class="seccio-intro">Tot això ho he tocat entre l'SMX, el DAM i els projectes.</p>
+    <p class="seccio-intro">Tot això ho he fet servir entre l'SMX, el DAM i els projectes d'aquí dalt.</p>
 
     <div class="blocs">
-      <article class="bloc" data-color="dades">
-        <h3>Llenguatges</h3>
+      <article class="bloc" data-color="mobil">
+        <h3>Mòbil</h3>
         <ul class="tecno gran">
-          <li>Python</li><li>Java</li><li>PHP</li><li>MySQL</li>
-          <li>Visual Basic .NET</li><li>C#</li>
+          <li>Kotlin</li><li>Jetpack Compose</li><li>Android Studio</li>
+          <li>Swift</li><li>SwiftUI</li><li>Xcode</li>
         </ul>
+      </article>
+
+      <article class="bloc" data-color="jocs">
+        <h3>Jocs</h3>
+        <ul class="tecno gran"><li>Godot</li><li>GDScript</li></ul>
       </article>
 
       <article class="bloc" data-color="web">
         <h3>Web</h3>
-        <ul class="tecno gran"><li>HTML</li><li>CSS</li></ul>
+        <ul class="tecno gran"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
       </article>
 
       <article class="bloc" data-color="escriptori">
-        <h3>Entorns de desenvolupament</h3>
+        <h3>Llenguatges</h3>
         <ul class="tecno gran">
-          <li>Eclipse</li><li>Visual Studio Code</li><li>Visual Studio 2022</li>
+          <li>Java</li><li>Python</li><li>C#</li><li>Visual Basic .NET</li><li>PHP</li><li>SQL</li>
+        </ul>
+      </article>
+
+      <article class="bloc" data-color="dades">
+        <h3>Eines</h3>
+        <ul class="tecno gran">
+          <li>Git</li><li>GitHub</li><li>Visual Studio Code</li><li>Visual Studio</li>
+          <li>Eclipse</li><li>VirtualBox</li><li>MySQL</li>
         </ul>
       </article>
 
@@ -195,13 +305,6 @@
           <li>Configuració bàsica de xarxes</li>
           <li>Administració de Windows</li>
           <li>Nocions de Linux</li>
-        </ul>
-      </article>
-
-      <article class="bloc" data-color="dades">
-        <h3>Eines</h3>
-        <ul class="tecno gran">
-          <li>VirtualBox</li><li>Git</li><li>GitHub</li><li>Excel</li>
         </ul>
       </article>
 
@@ -278,7 +381,7 @@
       <p>Si vols comentar qualsevol d'aquests projectes o parlar de pràctiques, escriu-me i et responc.</p>
       <p class="accions">
         <a class="boto boto-ple" href="mailto:miquel28.ml@gmail.com">miquel28.ml@gmail.com</a>
-        <a class="boto" href="https://github.com/miquellarios-byte" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="boto" href="https://github.com/miquellarios" target="_blank" rel="noopener noreferrer">GitHub</a>
       </p>
     </div>
   </section>
