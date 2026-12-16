@@ -3,92 +3,101 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Miquel Larios Linares — Portafolis</title>
-<meta name="description" content="Portafolis de Miquel Larios Linares, estudiant de Desenvolupament d'Aplicacions Multiplataforma a Reus. Projectes, coneixements, formació i contacte.">
-<meta name="theme-color" content="#f6f8fc">
+<title>Miquel Larios Linares — Desenvolupador d'aplicacions multiplataforma</title>
+<meta name="description" content="Portafolis de Miquel Larios Linares, estudiant de 2n de DAM a l'Institut Baix Camp. Apps d'Android i iOS, jocs, web i escriptori, amb el codi a GitHub.">
+<meta name="theme-color" content="#f7f8fa">
+<meta property="og:title" content="Miquel Larios Linares — Portafolis">
+<meta property="og:description" content="Apps d'Android i iOS, jocs, web i escriptori. Estudiant de 2n de DAM.">
+<meta property="og:image" content="https://miquellarios.github.io/media/voodoocombo.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5bea'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='white'%3EML%3C/text%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <a class="skip-link" href="#principal">Vés al contingut</a>
 
-<!-- Fons decoratiu -->
-<div class="bombolles" aria-hidden="true">
-  <span class="bombolla b1"></span>
-  <span class="bombolla b2"></span>
-  <span class="bombolla b3"></span>
-  <span class="bombolla b4"></span>
-  <span class="bombolla b5"></span>
-</div>
-
-<!-- ================= NAVEGACIÓ ================= -->
-<header class="capçalera">
-  <nav class="nav" aria-label="Navegació principal">
-    <ul>
-      <li><a href="#inici" class="nav-link">Inici</a></li>
-      <li><a href="#projectes" class="nav-link">Projectes</a></li>
-      <li><a href="#coneixements" class="nav-link">Coneixements</a></li>
-      <li><a href="#formacio" class="nav-link">Formació</a></li>
-      <li><a href="#contacte" class="nav-link">Contacte</a></li>
-    </ul>
-  </nav>
+<!-- ================= CAPÇALERA ================= -->
+<header class="capcalera">
+  <div class="capcalera-dins">
+    <a class="marca" href="#inici" aria-label="Miquel Larios, inici">
+      <span class="marca-logo" aria-hidden="true">ML</span>
+      <span class="marca-nom">Miquel Larios</span>
+    </a>
+    <nav class="nav" aria-label="Navegació principal">
+      <ul>
+        <li><a href="#inici" class="nav-link">Inici</a></li>
+        <li><a href="#projectes" class="nav-link">Projectes</a></li>
+        <li><a href="#coneixements" class="nav-link">Coneixements</a></li>
+        <li><a href="#formacio" class="nav-link">Formació</a></li>
+        <li><a href="#contacte" class="nav-link">Contacte</a></li>
+      </ul>
+    </nav>
+    <button type="button" id="tema" class="tema" aria-pressed="false">
+      <span class="tema-icona" aria-hidden="true">◐</span>
+      <span class="tema-text">Fosc</span>
+    </button>
+  </div>
 </header>
-
-<!-- Botó de tema clar/fosc -->
-<button type="button" id="tema" class="tema" aria-pressed="false">
-  <span class="tema-icona" aria-hidden="true">◐</span>
-  <span class="tema-text">Fosc</span>
-</button>
 
 <main id="principal">
 
   <!-- ================= INICI ================= -->
   <section id="inici" class="inici">
+    <div class="inici-text">
+      <p class="estat"><span class="punt" aria-hidden="true"></span>Disponible per a pràctiques</p>
+      <h1>Miquel Larios Linares</h1>
+      <p class="rol">Desenvolupador d'aplicacions multiplataforma</p>
+      <p class="presentacio">
+        Estudiant de 2n de DAM a l'Institut Baix Camp. Vinc dels sistemes i les xarxes, i ara faig
+        apps d'Android i iOS, jocs i webs. M'agrada que les coses funcionin bé i que siguin agradables
+        de fer servir. Busco unes pràctiques on treballar en projectes reals.
+      </p>
+      <p class="accions">
+        <a class="boto boto-ple" href="#projectes">Veure els projectes</a>
+        <a class="boto" href="descarregues/VoodooCombo-0.25.0-windows.zip" download>
+          <span aria-hidden="true">↓</span> Prova el meu joc
+        </a>
+        <a class="boto boto-net" href="https://github.com/miquellarios" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
+      <ul class="dades">
+        <li><span class="dada-etiqueta">Població</span>Tarragona</li>
+        <li><span class="dada-etiqueta">Correu</span><a href="mailto:miquel28.ml@gmail.com">miquel28.ml@gmail.com</a></li>
+        <li><span class="dada-etiqueta">Idiomes</span>Català, castellà i anglès</li>
+      </ul>
+    </div>
     <figure class="retrat">
       <img src="foto.png" alt="Retrat de Miquel Larios Linares" width="286" height="331">
     </figure>
-
-    <p class="estat"><span class="punt" aria-hidden="true"></span>Disponible per a pràctiques</p>
-
-    <h1>Miquel Larios Linares</h1>
-    <p class="rol">Estudiant de Desenvolupament d'Aplicacions Multiplataforma</p>
-
-    <p class="presentacio">
-      Vaig començar pels sistemes i les xarxes i he acabat al desenvolupament,
-      així que tant em trobo còmode muntant i configurant una màquina com escrivint
-      el codi que hi corre a sobre. Ara curso DAM a l'Institut Baix Camp i busco
-      unes pràctiques on treballar en projectes reals.
-    </p>
-
-    <ul class="dades">
-      <li><span class="dada-etiqueta">Població</span>Tarragona</li>
-      <li><span class="dada-etiqueta">Correu</span><a href="mailto:miquel28.ml@gmail.com">miquel28.ml@gmail.com</a></li>
-      <li><span class="dada-etiqueta">GitHub</span><a href="https://github.com/miquellarios" target="_blank" rel="noopener noreferrer">miquellarios</a></li>
-      <li><span class="dada-etiqueta">Idiomes</span>Català, castellà i anglès</li>
-    </ul>
-
-    <p class="accions">
-      <a class="boto boto-ple" href="#projectes">Veure els projectes</a>
-      <a class="boto" href="mailto:miquel28.ml@gmail.com">Escriu-me</a>
-    </p>
   </section>
+
+  <!-- Xifres -->
+  <ul class="xifres" aria-label="Resum">
+    <li><span class="xifra">9</span><span class="xifra-text">projectes amb el codi a GitHub</span></li>
+    <li><span class="xifra">4</span><span class="xifra-text">plataformes: Android, iOS, Windows i web</span></li>
+    <li><span class="xifra">2</span><span class="xifra-text">projectes en equip</span></li>
+    <li><span class="xifra">1</span><span class="xifra-text">joc complet que pots descarregar</span></li>
+  </ul>
 
   <!-- ================= PROJECTES ================= -->
   <section id="projectes" class="seccio">
-    <h2>Projectes</h2>
-    <p class="seccio-intro">Tots són projectes reals amb el codi a GitHub. Filtra per tipus per trobar més ràpid el que t'interessi.</p>
-
-    <div class="filtres" role="group" aria-label="Filtrar projectes per tipus">
-      <button type="button" class="filtre" data-filter="tots" aria-pressed="true">Tots</button>
-      <button type="button" class="filtre" data-filter="jocs" aria-pressed="false">Jocs</button>
-      <button type="button" class="filtre" data-filter="mobil" aria-pressed="false">Mòbil</button>
-      <button type="button" class="filtre" data-filter="web" aria-pressed="false">Web</button>
-      <button type="button" class="filtre" data-filter="escriptori" aria-pressed="false">Escriptori</button>
-      <button type="button" class="filtre" data-filter="equip" aria-pressed="false">En equip</button>
+    <div class="seccio-cap">
+      <div>
+        <p class="eyebrow">Portafolis</p>
+        <h2>Projectes</h2>
+        <p class="seccio-intro">Tots són projectes reals amb el codi publicat. Filtra per tipus.</p>
+      </div>
+      <div class="filtres" role="group" aria-label="Filtrar projectes per tipus">
+        <button type="button" class="filtre" data-filter="tots" aria-pressed="true">Tots</button>
+        <button type="button" class="filtre" data-filter="jocs" aria-pressed="false">Jocs</button>
+        <button type="button" class="filtre" data-filter="mobil" aria-pressed="false">Mòbil</button>
+        <button type="button" class="filtre" data-filter="web" aria-pressed="false">Web</button>
+        <button type="button" class="filtre" data-filter="escriptori" aria-pressed="false">Escriptori</button>
+        <button type="button" class="filtre" data-filter="equip" aria-pressed="false">En equip</button>
+      </div>
     </div>
 
     <p class="comptador" id="comptador" aria-live="polite"></p>
@@ -112,10 +121,18 @@
           <p class="fitxa-text">
             Joc multijugador per a 2–4 persones, fet en equip amb en Joel Puyo (DevChallenge3).
             Ninots vudú es barallen per uns doblons en partides de 90 segons: 12 personatges amb
-            dos atacs cadascun, bots amb tres nivells, partides a classe i per internet amb un enllaç.
+            dos atacs cadascun, bots amb tres nivells i partides a classe o per internet.
             Tot l'art i el so estan generats amb codi.
           </p>
           <ul class="tecno"><li>Godot 4</li><li>GDScript</li><li>Photon</li><li>Firebase</li><li>Python</li><li>Blender</li></ul>
+          <div class="descarrega">
+            <a class="boto boto-ple" href="descarregues/VoodooCombo-0.25.0-windows.zip" download>
+              <span aria-hidden="true">↓</span> Descarrega per a Windows
+            </a>
+            <p class="descarrega-info">Versió 0.25 · Windows 10 i 11 · 59 MB<br>
+              Descomprimeix el .zip i obre <code>VoodooCombo.exe</code>. Si Windows avisa, clica
+              «Més informació» i «Executa igualment».</p>
+          </div>
           <p class="fitxa-enllacos">
             <a href="https://github.com/miquellarios/voodoocombo" target="_blank" rel="noopener noreferrer">Codi</a>
             <a href="https://github.com/miquellarios/voodoocombo#readme" target="_blank" rel="noopener noreferrer">Com es juga</a>
@@ -255,14 +272,19 @@
     </ul>
 
     <p class="mes-github">
-      <a class="boto" href="https://github.com/miquellarios" target="_blank" rel="noopener noreferrer">Veure tot el meu GitHub</a>
+      <a class="boto" href="https://github.com/miquellarios" target="_blank" rel="noopener noreferrer">Veure tot el meu GitHub <span aria-hidden="true">→</span></a>
     </p>
   </section>
 
   <!-- ================= CONEIXEMENTS ================= -->
   <section id="coneixements" class="seccio">
-    <h2>Coneixements</h2>
-    <p class="seccio-intro">Tot això ho he fet servir entre l'SMX, el DAM i els projectes d'aquí dalt.</p>
+    <div class="seccio-cap">
+      <div>
+        <p class="eyebrow">El que faig servir</p>
+        <h2>Coneixements</h2>
+        <p class="seccio-intro">Tot això ho he fet servir entre l'SMX, el DAM i els projectes d'aquí dalt.</p>
+      </div>
+    </div>
 
     <div class="blocs">
       <article class="bloc" data-color="mobil">
@@ -272,24 +294,20 @@
           <li>Swift</li><li>SwiftUI</li><li>Xcode</li>
         </ul>
       </article>
-
       <article class="bloc" data-color="jocs">
         <h3>Jocs</h3>
         <ul class="tecno gran"><li>Godot</li><li>GDScript</li></ul>
       </article>
-
       <article class="bloc" data-color="web">
         <h3>Web</h3>
         <ul class="tecno gran"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
       </article>
-
       <article class="bloc" data-color="escriptori">
         <h3>Llenguatges</h3>
         <ul class="tecno gran">
           <li>Java</li><li>Python</li><li>C#</li><li>Visual Basic .NET</li><li>PHP</li><li>SQL</li>
         </ul>
       </article>
-
       <article class="bloc" data-color="dades">
         <h3>Eines</h3>
         <ul class="tecno gran">
@@ -297,21 +315,11 @@
           <li>Eclipse</li><li>VirtualBox</li><li>MySQL</li>
         </ul>
       </article>
-
       <article class="bloc" data-color="sistemes">
         <h3>Sistemes i xarxes</h3>
         <ul class="tecno gran">
-          <li>Muntatge i manteniment d'equips</li>
-          <li>Configuració bàsica de xarxes</li>
-          <li>Administració de Windows</li>
-          <li>Nocions de Linux</li>
-        </ul>
-      </article>
-
-      <article class="bloc" data-color="web">
-        <h3>Idiomes</h3>
-        <ul class="tecno gran">
-          <li>Català natiu</li><li>Castellà natiu</li><li>Anglès intermedi</li>
+          <li>Muntatge i manteniment d'equips</li><li>Configuració bàsica de xarxes</li>
+          <li>Administració de Windows</li><li>Nocions de Linux</li>
         </ul>
       </article>
     </div>
@@ -319,66 +327,80 @@
 
   <!-- ================= FORMACIÓ ================= -->
   <section id="formacio" class="seccio">
-    <h2>Formació i certificats</h2>
+    <div class="seccio-cap">
+      <div>
+        <p class="eyebrow">Trajectòria</p>
+        <h2>Formació i experiència</h2>
+      </div>
+    </div>
 
-    <h3 class="subtitol">Formació acadèmica</h3>
-    <ul class="linia">
-      <li data-color="escriptori">
-        <span class="linia-any">2025 — actualitat</span>
-        <span class="linia-titol">Desenvolupament d'Aplicacions Multiplataforma</span>
-        <span class="linia-lloc">Institut Baix Camp, Reus</span>
-      </li>
-      <li data-color="sistemes">
-        <span class="linia-any">2022 — 2024</span>
-        <span class="linia-titol">Sistemes Microinformàtics i Xarxes</span>
-        <span class="linia-lloc">Institut Vidal i Barraquer, Tarragona</span>
-      </li>
-    </ul>
+    <div class="trajectoria">
+      <div>
+        <h3 class="subtitol">Formació acadèmica</h3>
+        <ul class="linia">
+          <li data-color="escriptori">
+            <span class="linia-any">2025 — actualitat</span>
+            <span class="linia-titol">Desenvolupament d'Aplicacions Multiplataforma</span>
+            <span class="linia-lloc">Institut Baix Camp, Reus</span>
+          </li>
+          <li data-color="sistemes">
+            <span class="linia-any">2022 — 2024</span>
+            <span class="linia-titol">Sistemes Microinformàtics i Xarxes</span>
+            <span class="linia-lloc">Institut Vidal i Barraquer, Tarragona</span>
+          </li>
+        </ul>
 
-    <h3 class="subtitol">Certificats i cursos</h3>
-    <ul class="linia">
-      <li data-color="web">
-        <span class="linia-any">2025</span>
-        <span class="linia-titol">Fundamentos de JavaScript</span>
-        <span class="linia-lloc">8 hores</span>
-      </li>
-      <li data-color="dades">
-        <span class="linia-any">2025</span>
-        <span class="linia-titol">Python desde cero</span>
-        <span class="linia-lloc">12 hores</span>
-      </li>
-      <li data-color="sistemes">
-        <span class="linia-any">2022</span>
-        <span class="linia-titol">Socorrisme</span>
-        <span class="linia-lloc">GLOBAL ENCESAP, 100 hores</span>
-      </li>
-    </ul>
+        <h3 class="subtitol">Certificats i cursos</h3>
+        <ul class="linia">
+          <li data-color="web">
+            <span class="linia-any">2025</span>
+            <span class="linia-titol">Fundamentos de JavaScript</span>
+            <span class="linia-lloc">8 hores</span>
+          </li>
+          <li data-color="dades">
+            <span class="linia-any">2025</span>
+            <span class="linia-titol">Python desde cero</span>
+            <span class="linia-lloc">12 hores</span>
+          </li>
+          <li data-color="sistemes">
+            <span class="linia-any">2022</span>
+            <span class="linia-titol">Socorrisme</span>
+            <span class="linia-lloc">GLOBAL ENCESAP, 100 hores</span>
+          </li>
+        </ul>
+      </div>
 
-    <h3 class="subtitol">Experiència i voluntariat</h3>
-    <ul class="linia">
-      <li data-color="escriptori">
-        <span class="linia-any">2022 — 2025</span>
-        <span class="linia-titol">Socorrista</span>
-        <span class="linia-lloc">Càmping Trillas, Hotel Belvedere i Sangulí Càmping &amp; Resort, Tarragona</span>
-      </li>
-      <li data-color="web">
-        <span class="linia-any">2022</span>
-        <span class="linia-titol">Assistent de bany · voluntariat</span>
-        <span class="linia-lloc">WAVE SOS, Torredembarra. Assistència a persones amb discapacitat o mobilitat reduïda</span>
-      </li>
-      <li data-color="dades">
-        <span class="linia-any">2021</span>
-        <span class="linia-titol">Cambrer</span>
-        <span class="linia-lloc">Mirall d'Estiu, Tarragona</span>
-      </li>
-    </ul>
+      <div>
+        <h3 class="subtitol">Experiència i voluntariat</h3>
+        <ul class="linia">
+          <li data-color="escriptori">
+            <span class="linia-any">2022 — 2025</span>
+            <span class="linia-titol">Socorrista</span>
+            <span class="linia-lloc">Càmping Trillas, Hotel Belvedere i Sangulí Càmping &amp; Resort, Tarragona</span>
+          </li>
+          <li data-color="web">
+            <span class="linia-any">2022</span>
+            <span class="linia-titol">Assistent de bany · voluntariat</span>
+            <span class="linia-lloc">WAVE SOS, Torredembarra. Assistència a persones amb discapacitat o mobilitat reduïda</span>
+          </li>
+          <li data-color="dades">
+            <span class="linia-any">2021</span>
+            <span class="linia-titol">Cambrer</span>
+            <span class="linia-lloc">Mirall d'Estiu, Tarragona</span>
+          </li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <!-- ================= CONTACTE ================= -->
   <section id="contacte" class="seccio">
-    <h2>Contacte</h2>
     <div class="contacte">
-      <p>Si vols comentar qualsevol d'aquests projectes o parlar de pràctiques, escriu-me i et responc.</p>
+      <div>
+        <p class="eyebrow">Contacte</p>
+        <h2>Parlem?</h2>
+        <p>Si vols comentar qualsevol d'aquests projectes o parlar de pràctiques, escriu-me i et responc.</p>
+      </div>
       <p class="accions">
         <a class="boto boto-ple" href="mailto:miquel28.ml@gmail.com">miquel28.ml@gmail.com</a>
         <a class="boto" href="https://github.com/miquellarios" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -386,11 +408,11 @@
     </div>
   </section>
 
-  <footer class="peu">
-    <p>Miquel Larios Linares · <span id="any"></span> · Fet amb HTML, CSS i JavaScript</p>
-  </footer>
-
 </main>
+
+<footer class="peu">
+  <p>© <span id="any"></span> Miquel Larios Linares · Fet amb HTML, CSS i JavaScript · Publicat a GitHub Pages</p>
+</footer>
 
 <button type="button" id="amunt" class="amunt" hidden>
   <span aria-hidden="true">↑</span>
